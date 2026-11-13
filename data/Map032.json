@@ -8682,7 +8682,7 @@
             { "code": 657, "indent": 0, "parameters": ["Word Wrap = No Change"] },
             { "code": 250, "indent": 0, "parameters": [{ "name": "avoice9", "volume": 75, "pitch": 70, "pan": 0 }] },
             { "code": 101, "indent": 0, "parameters": ["", 0, 1, 2, ""] },
-            { "code": 401, "indent": 0, "parameters": ["Ноги болят, потому что я всё танцую. \\.Стоит ли мне"] },
+            { "code": 401, "indent": 0, "parameters": ["Ноги болят потому, что я всё танцую. \\.Стоит ли мне"] },
             { "code": 401, "indent": 0, "parameters": ["остановиться? \\.Я просто пытаюсь оживить этот ад."] },
             { "code": 401, "indent": 0, "parameters": ["Я не хочу, чтобы люди грустили, \\.даже если они смеются, "] },
             { "code": 401, "indent": 0, "parameters": ["когда я танцую на улице."] },
